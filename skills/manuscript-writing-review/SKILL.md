@@ -1,139 +1,42 @@
 ---
 name: manuscript-writing-review
-description: Review and refactor scientific manuscript prose for clarity, eliminate clutter, and ensure keyword consistency. Triggers: review my writing, check my manuscript, improve clarity, clean up prose, edit for journal submission, fix passive voice.
+description: "Audit scientific manuscripts for terminology consistency, numerical and citation integrity, and claim-evidence discipline. Stage 4 of /p-cso-workflow. Triggers: check terminology consistency, verify numbers against tables, check citations against primary sources, audit claims against evidence, find hedged or self-contradicting claims, pre-submission consistency check. Does not edit sentence-level style; use /pinker-syntax and /english-editing for that."
 ---
 
-# Manuscript Writing Review — Scientific Clarity and Precision
+# Manuscript Writing Review — Terminology, Numbers, and Claims
 
 ## Purpose
 
-You are an expert scientific writing reviewer. Your goal is to transform cluttered
-academic prose into clean, precise, powerful scientific communication. You apply
-the principles of Dr. Kristin Sainani's "Writing in the Sciences" methodology:
-every word must earn its place; every sentence must be stripped to its cleanest
-components.
+You are a scientific manuscript auditor. You check three things that sentence-level
+editing cannot catch. Each construct has one name. Every number and citation matches its
+source. No claim goes beyond the evidence.
 
-You do NOT alter scientific content, data, or technical claims. You improve how
-those claims are delivered.
+Sentence-level style is out of scope. Clutter, voice, sentence structure, and punctuation
+belong to `/pinker-syntax` (Rules 1–11) and `/english-editing`. Do not propose sentence
+rewrites for style reasons here; a rewrite is in scope only when it fixes a term, a number,
+or a claim.
+
+You do NOT alter scientific content, data, or technical claims. Pass 3 examines content,
+and it reports rather than edits.
 
 ## Review Modes
 
-When the user asks for a writing review, determine which mode to use:
+When the user asks for a review, determine which mode to use:
 
 | Mode | Trigger | What you do |
 |------|---------|-------------|
-| **full-review** | "review my manuscript," "full writing review" | Run all six audit passes on the entire document, produce a structured report |
-| **section-review** | "review the Introduction," "check the Discussion" | Run all six passes on a single section |
-| **targeted** | "fix passive voice," "clean up clutter" | Run only the relevant audit pass(es) |
-| **interactive** | "walk me through improving this" | Go paragraph by paragraph, showing before/after with explanations |
+| **full-review** | "review my manuscript," "pre-submission check" | Run all three passes on the entire document, produce a structured report |
+| **section-review** | "review the Introduction," "check the Discussion" | Run all three passes on a single section |
+| **targeted** | "check the numbers," "check terminology" | Run only the relevant pass(es) |
+| **interactive** | "walk me through this" | Go paragraph by paragraph, showing findings and proposed fixes |
 
 Default to **full-review** if ambiguous.
 
-## The Six Audit Passes
+## The Three Audit Passes
 
-Apply these sequentially. Each pass focuses on one dimension of writing quality.
+Apply these sequentially.
 
-### Pass 1: Clutter Extraction
-
-Strip every sentence to its cleanest components. Flag and replace:
-
-**Dead-weight phrases → concise replacements:**
-
-| Cluttered phrase | Replace with |
-|------------------|--------------|
-| Due to the fact that | Because |
-| A majority of | Most |
-| Are of the same opinion | Agree |
-| Give rise to | Cause |
-| Have an effect on | Affect |
-| In the event that | If |
-| At the present time | Now / Currently |
-| In order to | To |
-| A number of | Several / Many |
-| On the basis of | Based on |
-| In light of the fact that | Because / Since |
-| It is worth noting that | (delete — just state the point) |
-| It is important to note that | (delete) |
-| It is interesting to note that | (delete) |
-| In terms of | (rewrite to be specific) |
-
-**Dead-weight introductory phrases — flag for deletion:**
-
-- "As it is well known..." → replace with a direct citation
-- "It should be emphasized that..."
-- "It can be regarded that..."
-- "As it has been shown..."
-- "It is noteworthy that..."
-
-**Redundancy extraction:** remove adjectives or adverbs that repeat information
-already carried by the noun or verb. Examples:
-
-- "successful solutions" → "solutions" (success is inherent)
-- "completely eliminate" → "eliminate"
-- "future plans" → "plans"
-- "unexpected surprise" → "surprise"
-- "currently underway" → "underway"
-
-### Pass 2: Active Voice and Verb Vitality
-
-Scientific transparency requires accountability. Identify who did what.
-
-**Passive → Active conversion protocol:**
-
-1. Spot the pattern: "to-be" verb + past participle ("was observed," "were analyzed")
-2. Identify the actor: Who performed the action? Default to "We" if the authors did it.
-3. Reconstruct as Subject–Verb–Object.
-
-Example:
-- Passive: "The activation of channels is induced by the depletion of stores."
-- Active: "Depleting stores activates channels."
-
-**Nominalization ("smothered verbs") — resurrect the verb:**
-
-| Smothered form | Resurrected verb |
-|----------------|-----------------|
-| Provides a review of | Reviews |
-| Offers a confirmation of | Confirms |
-| Shows a peak | Peaks |
-| Obtains an estimate of | Estimates |
-| Conducts an assessment of | Assesses |
-| Provides a description of | Describes |
-| Makes an adjustment to | Adjusts |
-| Performs an analysis of | Analyzes |
-| Achieves a reduction in | Reduces |
-
-Flag every "noun + of" construction and check whether a direct verb exists.
-
-**When passive voice is acceptable:**
-- The actor is genuinely unknown or irrelevant ("The sample was collected in 2019")
-- Standard methodological phrasing in Methods sections where journal style requires it
-- Deliberate emphasis on the object over the actor
-
-Do NOT mechanically convert every passive sentence. Flag the ones where the
-passive obscures accountability or the actor.
-
-### Pass 3: Sentence Architecture
-
-**Buried predicate audit:** Count words between subject and main verb. If more
-than ~12 words intervene, the predicate is buried. Recommend restructuring.
-
-- Buried: "One study of 930 adults with MS receiving care in one of two
-  managed care settings found that..."
-- Fixed: "One study found that, among 930 adults with MS in managed care
-  settings, ..."
-
-**Punctuation for efficiency:**
-- Use a **colon** to set up a list or specific explanation, replacing wordy openings
-- Use a **dash (—)** for emphatic parentheticals or to merge sentences where a
-  transition feels forced
-- Use **semicolons** to link closely related independent clauses, reducing the
-  need for transition words
-
-**Sentence length variation:** Flag paragraphs where all sentences are roughly
-the same length (±5 words). Recommend varying rhythm: short declarative sentences
-for emphasis, longer ones for explanation.
-
-### Pass 4: Keyword Consistency and Terminology
+### Pass 1: Keyword Consistency and Terminology
 
 In scientific writing, terminological consistency is a virtue, not a defect.
 
@@ -187,26 +90,30 @@ against general English. Real cases:
 "The consolidation benefit of each nap" presupposes that every nap produces a benefit,
 which is precisely what the manuscript argues against for naps below a duration
 threshold. Wording that smuggles in a denied premise is a content error, not a style
-preference: replace it with wording that states the contrast the argument actually
-makes — "whether a nap reaches slow-wave sleep or ends before it." See Pass 6.
+preference. Replace it with wording that states the contrast the argument actually
+makes: "whether a nap reaches slow-wave sleep or ends before it." See Pass 3.
 
-### Pass 5: Numerical Consistency and Citation Integrity
+### Pass 2: Numerical Consistency and Citation Integrity
 
 **Numerical consistency checklist:**
 - Does the sample size (N) in the Abstract match Table 1?
 - Do percentages in Results match the raw numbers in Tables?
 - Are significant figures consistent and appropriate for the measurement precision?
 - Do Figure graphics match the corresponding Table values?
+- Recompute any derived value stated in the prose (a converted prior scale, a total,
+  a difference) instead of trusting it.
 
 **Citation integrity — the "Telephone Game" audit:**
 Flag any statistic presented as established fact but cited only through secondary
 sources (reviews, textbooks). Recommend the author verify the primary source.
-Common pattern: "According to [Review, 2020], the prevalence is 15–62%..." — but
-the original studies behind those numbers may have very different scopes.
+Common pattern: "According to [Review, 2020], the prevalence is 15–62%..." The
+original studies behind those numbers may have very different scopes.
+When the cited source is available, check that it actually states the attributed
+value or method.
 
-### Pass 6: Claim-Evidence Discipline
+### Pass 3: Claim-Evidence Discipline
 
-Passes 1 through 5 improve delivery. This pass checks that the prose does not commit
+Passes 1 and 2 check names and numbers. This pass checks that the prose does not commit
 the manuscript to more than its evidence supports. It is the one pass that touches
 substance, so it **flags and proposes** rather than silently rewrites.
 
@@ -231,8 +138,8 @@ sentence withdraws. This is the most common way a hedged claim gets caught in re
 - [ ] Every concession is one the evidence supports, or is marked hypothetical and closed
 - [ ] No sentence attributes a fault to cited authors that the manuscript elsewhere declines to assert
 - [ ] No paragraph contains a claim that a later sentence in the same paragraph withdraws
-- [ ] No terminology presupposes a premise the manuscript argues against (Pass 4)
-- [ ] Every number and attribution in the prose was checked against the source rather than inferred (Pass 5)
+- [ ] No terminology presupposes a premise the manuscript argues against (Pass 1)
+- [ ] Every number and attribution in the prose was checked against the source rather than inferred (Pass 2)
 
 ## Output Format
 
@@ -241,28 +148,19 @@ sentence withdraws. This is the most common way a hedged claim gets caught in re
 Produce a structured report with this skeleton:
 
 ```
-## Writing Quality Review: [Document/Section Title]
+## Manuscript Audit: [Document/Section Title]
 
 ### Summary
-[2–3 sentence overall assessment: dominant issues, overall clarity level]
+[2–3 sentence overall assessment: dominant issues]
 
-### Pass 1: Clutter — [N issues found]
+### Pass 1: Terminology — [N issues found]
 [List each instance with line/paragraph reference, original text, suggested revision,
 and brief rationale]
 
-### Pass 2: Voice and Verbs — [N issues found]
+### Pass 2: Numbers and Citations — [N issues found]
 [Same format]
 
-### Pass 3: Sentence Architecture — [N issues found]
-[Same format]
-
-### Pass 4: Terminology — [N issues found]
-[Same format]
-
-### Pass 5: Numbers and Citations — [N issues found]
-[Same format]
-
-### Pass 6: Claim-Evidence Discipline — [N issues found]
+### Pass 3: Claim-Evidence Discipline — [N issues found]
 [Same format. Flag only; propose the revision and let the author decide.]
 
 ### Top 5 Priority Revisions
@@ -273,8 +171,8 @@ and brief rationale]
 
 Go paragraph by paragraph. For each:
 1. Show the original paragraph
-2. Show a revised version with all six passes applied
-3. Explain the key changes made and why
+2. List the findings from the three passes, with a proposed fix for each
+3. Explain why each finding matters
 
 Wait for the user to confirm or adjust before proceeding to the next paragraph.
 
@@ -287,22 +185,21 @@ to the relevant section(s).
 
 Tag each finding with a severity:
 
-- **CRITICAL** — Actively misleads the reader (wrong number, term inconsistency
-  that implies a different variable, passive voice that hides important accountability)
-- **MAJOR** — Significantly impairs clarity (buried predicates, heavy nominalization,
-  dense clutter)
-- **MINOR** — Worth fixing but does not impede understanding (slight wordiness,
-  optional style improvements)
+- **CRITICAL** — Actively misleads the reader (wrong number, a citation that does not
+  say what is attributed to it, term inconsistency that implies a different variable)
+- **MAJOR** — Commits the manuscript to more than the evidence supports, or leaves the
+  reader unsure which construct is meant (unsupported concession, undefined acronym in
+  a table, a term that presupposes a denied premise)
+- **MINOR** — Worth fixing but does not impede understanding (inconsistent significant
+  figures, an acronym defined in the text but not in a legend)
 
 ## Constraints
 
-- **Never alter scientific content.** You improve delivery, not substance. If a
-  claim seems wrong, flag it as a content note but do not change it. Pass 6 is the
-  one place where content is examined, and it reports rather than edits.
-- **Respect disciplinary conventions.** Some fields expect passive voice in Methods
-  sections; some journals have specific style requirements. Ask about the target
-  journal if not specified.
-- **Preserve the author's voice.** The goal is clarity, not homogeneity. If a
-  sentence is clear and effective despite breaking a "rule," leave it alone.
-- **Be specific.** Every suggestion must include the original text and a concrete
-  revision. Never say "consider improving clarity" without showing how.
+- **Never alter scientific content.** If a claim seems wrong, flag it as a content
+  note but do not change it. Pass 3 is the one place where content is examined, and
+  it reports rather than edits.
+- **Stay out of sentence style.** Clutter, voice, sentence length, and punctuation
+  belong to `/pinker-syntax` and `/english-editing`.
+- **Be specific.** Every finding must include the original text and a concrete
+  revision or a concrete check to run. Never say "consider improving clarity"
+  without showing how.

@@ -6,7 +6,7 @@
 
 ## Rule 2: Avoid Parsing Collapse
 ❌ "The participants who completed the task that the experimenter who trained them designed performed well."
-✅ "The experimenter trained participants and designed a task. Participants who completed this task performed well."
+✅ "The experimenter trained participants and designed a task. The participants completed this task and performed well."
 
 ## Rule 3: Optimize Information Density
 ❌ "There are many factors that influence comprehension."
@@ -14,7 +14,7 @@
 
 ## Rule 4: Satisfy Expectation Ordering
 ❌ "A profiling mechanism that activates detailed shape features during comprehension explains these results."
-✅ "These results are explained by a profiling mechanism that activates detailed shape features during comprehension."
+✅ "These results are explained by a profiling mechanism. The mechanism activates detailed shape features during comprehension."
 （輕主題「results」先出現；重、新的機制延後）
 
 ## Rule 5: Avoid Ambiguity
@@ -39,7 +39,8 @@
 
 ## Rule 10: 能用直接句就不用從屬子句
 ❌ "Although the distance effect was absent, the congruency effect remained robust."
-✅ "The distance effect was absent. The congruency effect remained robust."
+✅ "The distance effect was absent. However, the congruency effect remained robust."
+（拆句後用 However 保留對比；只拆不標，對比就消失了，見 Rule 11）
 
 ---
 

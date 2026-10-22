@@ -1,6 +1,6 @@
 ---
 name: english-editing
-description: This skill should be used for professional academic English copyediting to improve clarity, grammar, and style while preserving technical accuracy and author voice. Systematically addresses article usage, grammar refinements, punctuation, word choice, and formatting. Applies evidence-based patterns derived from professional copyediting standards. Ideal for final manuscript polishing or language refinement of academic documents.
+description: "Professional English copyediting for academic manuscripts to improve clarity, grammar, and style. Triggers: grammar correction, article usage (a/an/the), final language polish on research text, psychology/linguistics writing."
 ---
 
 # English Editing Skill for Academic Writing
@@ -59,6 +59,7 @@ When editing academic documents, systematically apply these evidence-based patte
 
 ### Comma usage:
 - "principle where X" → "principle**, where** X" (add comma before non-restrictive "where")
+- This fixes punctuation in an existing clause only. Do not create new relative clauses. In text that has been through P-CSO, flag a non-restrictive where/which clause for splitting (`/pinker-syntax` Rule 9) instead of keeping it.
 
 ---
 
@@ -84,9 +85,10 @@ When editing academic documents, systematically apply these evidence-based patte
 
 ## 5. SENTENCE STRUCTURE
 
-### Connecting technical descriptions:
-- "doubles sample size. Power analysis" → "doubles the sample size**, with** power analysis"
-- Use connecting words (with, where, as) to improve flow in complex technical sentences
+### Sentence boundaries are not yours to change:
+- Do not merge sentences. Sentence structure belongs to `/pinker-syntax` Rules 7–11, which run before this skill.
+- Do not introduce "with" absolutes, relative clauses (where, which), or subordinate clauses (as, although, because, while) to connect sentences. These undo Rules 9–10.
+- If two sentences read as disconnected, flag it for the author. Do not join them. The fix is a sentence-initial connective (however, therefore) under Rules 10–11, and that belongs to the P-CSO stage.
 
 ### Phrase expansion:
 - "principle (general→specific)" → "**'general before specific'** principle"
@@ -114,7 +116,7 @@ When you receive a document to edit:
 2. **Second Pass - Grammar**:
    - Check pronoun clarity (add "it" where missing)
    - Fix spacing in notation (remove spaces in slashes)
-   - Add commas before non-restrictive clauses
+   - Add commas before existing non-restrictive clauses (do not create new ones)
 
 3. **Third Pass - Terminology**:
    - Verify stimulus/stimuli usage
@@ -122,9 +124,8 @@ When you receive a document to edit:
    - Verify name capitalization
 
 4. **Fourth Pass - Flow**:
-   - Connect related technical descriptions
    - Expand abbreviated phrases
-   - Ensure sentence clarity
+   - Confirm that no edit merged sentences or added clauses (Rules 7–11 of `/pinker-syntax`)
 
 ---
 
@@ -156,6 +157,7 @@ When editing, provide:
 While editing, preserve:
 - Technical terminology and jargon
 - Author's voice and style
+- Sentence boundaries set by the P-CSO stage
 - Citations and references
 - Formatting (bold, italics, headings)
 - Statistical notation
@@ -177,12 +179,12 @@ If you encounter:
 **Workflow Position**: Use `/english-editing` as **final polish** after content and style optimization
 
 **Recommended sequence**:
-1. **Draft**: Use `/notes-to-manuscript` or write manually
+1. **Draft**: Use `/p-cso-workflow` or write manually
 2. **Cognitive optimization**: Use `/p-cso-workflow` for sentence clarity and discourse coherence
 3. **Grammar polish**: Use `/english-editing` ← **You are here**
 
 **Alternative sequences**:
-- Quick iteration: `/pinker-quick` during drafting → `/english-editing` for final pass
+- Quick iteration: `/p-cso-workflow` during drafting → `/english-editing` for final pass
 - Modular approach: `/pinker-syntax` + `/pinker-coherence` → `/english-editing`
 
 **What `/english-editing` does that P-CSO skills don't**:

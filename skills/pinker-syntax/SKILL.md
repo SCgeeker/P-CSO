@@ -31,8 +31,8 @@ description: This skill should be used to optimize sentence-level syntax for cog
 7. **不用 em-dash 連接子句** — 拆成獨立句子或用明確連接詞。
 8. **不用括號放行內列表** — 改用 "including X, Y, and Z"。
 9. **不用關係子句（which/that/who）** — 改寫成獨立句子。
-10. **能用直接 SVO 句就不用從屬子句** — 優先主詞-動詞-受詞，避免 although/because/while 造成的隱性依賴。
-11. **連接詞負荷** — 逐句清點對等連接詞。一句三個以上的 and 即為串接，必須拆句。每個 and 都要問：這裡的關係真的是「加合」嗎？若實為對比、因果或讓步，換成精確的連接詞（but / however / because / therefore / although）。以 and 作為預設接合詞會把論證結構壓平成清單，並遮蔽最該被看見的那一個關係。
+10. **能用直接 SVO 句就不用從屬子句** — 優先主詞-動詞-受詞，避免 although/because/while 造成的隱性依賴。拆成兩句時，用句首連接副詞（however / therefore）標出原本的關係，不可讓關係消失。
+11. **連接詞負荷** — 逐句清點對等連接詞。一句三個以上的 and 即為串接，必須拆句。每個 and 都要問：這裡的關係真的是「加合」嗎？若實為對比、因果或讓步，換成精確的連接詞：句內用 but / yet / so，拆句用 however / therefore。不換成 although / because（見 Rule 10）。以 and 作為預設接合詞會把論證結構壓平成清單，並遮蔽最該被看見的那一個關係。
 
 ## 工作流程
 1. 讀入使用者文本，先跑 Negative Constraints 掃描。
@@ -59,5 +59,5 @@ description: This skill should be used to optimize sentence-level syntax for cog
 | 一句多個 and／用 and 表對比 | Rule 11 |
 
 ---
-**Skill Version**：3.0（context engineering 重構：拆分 references/，Rules 1–10 實質內容不變）
+**Skill Version**：3.0
 **References**：`references/rules-detail.md`（規則詳解、Checklist、Output Format）、`references/examples.md`（精選範例）

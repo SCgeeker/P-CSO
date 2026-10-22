@@ -20,6 +20,8 @@
 10. **不用括號放行內列表** — 改用 "including X, Y, and Z"。
 11. **不用關係子句（which/that/who）** — 改寫成獨立句子。
 12. **能用直接 SVO 句就不用從屬子句** — 優先主詞-動詞-受詞。
+13. **無連接詞串接** — 一句三個以上的 and 即為串接，拆句（Rule 11）。
+14. **不以 and 表對比、因果或讓步** — 依實際關係換成精確的連接詞（Rule 11）。
 
 ---
 
@@ -68,9 +70,9 @@
 
 ---
 
-## Rules 7–10（User-Confirmed Style Conventions）詳解
+## Rules 7–11（User-Confirmed Style Conventions）詳解
 
-這四條延伸自 6 大 Pinker 規則，源自 2026-02-24、2026-03-06 的 session 確認，是全域 CLAUDE.md 與 `/p-cso-workflow` 引用的 canonical 規範，每次修訂都必須套用：
+Rules 7–11 延伸自 6 大 Pinker 規則，構成全域 CLAUDE.md 與 `/p-cso-workflow` 引用的 canonical 規範，每次修訂都必須套用：
 
 **Rule 7：不用 em-dash 連接子句**
 理由：em-dash 常被用來偷懶地黏合兩個本該獨立的想法。改寫為兩個句子，語意關係更明確。
@@ -82,14 +84,9 @@
 理由：關係子句常導致中心內嵌與資訊密度過高。拆成獨立句子，讓每個子句只承載一個命題。
 
 **Rule 10：能用直接句就不用從屬子句**
-理由：從屬連接詞（although、because、while 等）製造隱性的邏輯依賴，讀者需要暫存前句才能理解後句。改寫為兩個直述句，邏輯關係用內容本身呈現。
+理由：從屬連接詞（although、because、while 等）製造隱性的邏輯依賴，讀者需要暫存前句才能理解後句。改寫為兩個直述句，並用句首連接副詞（however、therefore）標出原本的關係。拆句不可讓關係消失：「A. B.」若讀起來像兩件並列的事實，就違反了 Rule 11。
 
----
-
-
----
-
-## Rule 11：連接詞負荷（Conjunction Load）
+### Rule 11：連接詞負荷（Conjunction Load）
 
 **問題**：以 and 作為預設接合詞。句子在文法上完全成立，每個 and 單獨看也讀得通，
 因此既有的規則都掃不到：它不是 em-dash，不是括號列表，不是關係子句，也不是歧義連接詞。
@@ -99,7 +96,7 @@
 1. **串接（chaining）** — 一句裡三個以上的對等連接詞。論證結構被壓平成清單，
    讀者無從得知哪一個關係才是重點。
 2. **加合預設（additive default）** — 關係其實是對比、因果或讓步，卻用 and。
-   `/pinker-coherence` 的負面約束第 4 條只點名 while 與 also，未涵蓋 and。
+   `/pinker-coherence` 的負面約束第 4 條處理句際層級的同類誤用；句內的連接詞負荷由本規則負責。
 
 **操作步驟**
 
@@ -107,7 +104,8 @@
 2. 三個以上 → 拆句。
 3. 對每一個 and，問：兩端是否真為並列的加合關係？
    - 是 → 保留。
-   - 否 → 依實際關係換成 but、however、because、therefore、although。
+   - 否 → 依實際關係換成句內的 but、yet、so，或拆句後用句首的 however、therefore。
+     不換成 although、because：那會造出 Rule 10 要拆掉的從屬子句。
 
 **判準**：把 and 兩端對調，語意若明顯走樣，該關係就不是加合。
 
@@ -124,6 +122,7 @@
 - [ ] 沒有在缺乏 given-new 正當性的情況下使用被動語態
 - [ ] 簡化過程中沒有製造新的名詞堆疊
 - [ ] 所有平行結構句法一致
+- [ ] 沒有一句含三個以上的 and，也沒有用 and 連接實為對比、因果或讓步的關係
 - [ ] 原意完整保留——沒有增刪內容
 
 這一步是為了抓住最常見的失敗模式：修好一個 pattern，卻不小心引入另一個。
@@ -168,7 +167,7 @@
 - Rule 5 (Ambiguity): [X instances]
 - Rule 6 (Consistency): [X instances]
 
-**User conventions applied**: [list Rules 7–10 that fired]
+**User conventions applied**: [list Rules 7–11 that fired]
 
 **Self-review**: [Confirm all checklist items passed, or note any that required a second fix]
 
@@ -210,11 +209,10 @@
 | Lists / comparisons messy | Rule 6 |
 | General wordiness | Rule 3 |
 | Contains em-dash / parentheses / which-clause | Rules 7–10 |
+| Three or more "and" in a sentence / "and" used for contrast | Rule 11 |
 
 ---
 
-**Skill Version**: 2.0
-**Changes from v1**: Added Negative Constraints section, Few-Shot Examples (5 pairs from Pinker Ch.4), Self-Review Checklist (Recursive Self-Improvement pattern). Rules 1–10 unchanged.
 **Framework**: Pinker's "The Sense of Style" — Chapter 4
 **Optimized for**: Academic research writing
 **Scope**: Sentence-level syntax only (not discourse coherence)

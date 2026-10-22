@@ -2,7 +2,7 @@
 
 **P-CSO**: Pinker's Cognitive Style Optimization
 **Framework**: Steven Pinker's "The Sense of Style" (Chapters 4 & 5)
-**Version**: 1.0.0
+**Version**: 2.0.0
 **Author**: Sau-Chin Chen
 
 ---
@@ -72,7 +72,7 @@ P-CSO（Pinker's Cognitive Style Optimization）是基於認知科學原理的�
 
 #### 4. `manuscript-writing-review` - 手稿稽核
 **用途**：術語一致性、數值與引註一致性、主張與證據紀律
-**包含**：六道稽核（冗詞、被動語態、句構、術語、數值引註、主張紀律）
+**包含**：三道稽核（術語、數值與引註、主張紀律）；不處理句子風格，那是 `/pinker-syntax` 與 `/english-editing` 的範圍
 **適用**：改寫後檢查術語是否統一、數字是否過期、讓步與指控是否超出證據
 **時間**：30-60 分鐘
 
@@ -222,10 +222,10 @@ P-CSO（Pinker's Cognitive Style Optimization）是基於認知科學原理的�
 | 2. 解析崩潰 | 嵌套從句 | 拆分為簡單句 | 避免 "The X who did Y that Z designed..." |
 | 3. 資訊密度 | 冗長表述 | 刪除冗餘詞彙 | "decide" 而非 "make a decision" |
 | 4. 預期順序 | 新資訊在前 | 已知資訊在前 | "Results are explained by..." |
-| 5. 歧義 | 花園路徑 | 添加標記、重新排序 | 恢復 "that"、"which" 如需要 |
+| 5. 歧義 | 花園路徑 | 添加標記、重新排序 | 補上補語標記 "that"；不新增 which 子句（Rule 9） |
 | 6. 一致性 | 一致性錯誤 | 修復平行結構 | "both X and Y" 使用匹配結構 |
 | 7-10. 子句規範 | em-dash、括號列表、關係子句、從屬子句 | 拆為獨立句或改用 SVO | "X. Y." 而非 "X, which Y" |
-| 11. 連接詞負荷 | 一句多個 and；以 and 表對比 | 拆句並換用精確連接詞 | "but"、"because" 而非 "and" |
+| 11. 連接詞負荷 | 一句多個 and；以 and 表對比 | 拆句並換用精確連接詞 | 句內用 "but"、"so"；拆句用 "However,"、"Therefore,"；不用 although／because（Rule 10） |
 
 **使用 `/pinker-syntax` 處理這些問題**
 
@@ -401,18 +401,18 @@ description: Skill 用途和使用時機的簡要描述（最多 1024 字符）
 
 **建議引用**：
 ```
-Chen, S.-C. (2025). P-CSO Writing Skills: Pinker's Cognitive Style Optimization
-  for Academic Writing (Version 0.9.0). https://github.com/SCgeeker/claude-writing-config
+Chen, S.-C. (2026). P-CSO Writing Skills: Pinker's Cognitive Style Optimization
+  for Academic Writing (Version 2.0.0). https://github.com/SCgeeker/P-CSO
 ```
 
 ---
 
 ## 版本資訊
 
-**當前版本**: 0.9.0 (Preview/Beta)
-**發布日期**: 2025
+**當前版本**: 2.0.0
+**發布日期**: 2026-10-22
 **狀態**: ✅ 可用於生產環境，歡迎反饋
-**下一步**: 收集用戶反饋後發布 v1.0.0 正式版
+**變更紀錄**: 見 `CHANGELOG.md`
 
 ---
 

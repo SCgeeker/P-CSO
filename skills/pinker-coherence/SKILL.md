@@ -31,7 +31,7 @@ Full definitions, the 8-item negative-constraint prescan, the self-review checkl
 ## Workflow
 
 1. **Prescan**: run the 8 negative-constraint checks in `references/principles.md` against the input text.
-2. **Apply the 7 principles** above, using `references/principles.md` for operational detail and `references/examples.md` for calibration on hard cases.
+2. **Apply the 8 principles** above, using `references/principles.md` for operational detail and `references/examples.md` for calibration on hard cases.
 3. **Self-review**: run the checklist in `references/principles.md` before finalizing.
 4. **Output** using the format template in `references/principles.md` (original text, optimized text, per-issue diagnostics, summary of principles applied).
 5. Suggest `/pinker-syntax` for remaining sentence-level issues, `/english-editing` for final grammar polish, or `/p-cso-workflow` for the full pipeline.

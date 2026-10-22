@@ -119,12 +119,14 @@ Naming a concept is given-before-new at document scale (Principle 2). Check wher
 3. If relationship isn't obvious, add appropriate connective
 
 **Connective Inventory**:
-- **Cause/Effect**: *because*, *therefore*, *thus*, *so*, *consequently*, *as a result*
+句際連接只用句首連接副詞或對等連接詞。*because*、*although*、*even though*、*despite* 會把兩句併成從屬子句，違反 `/pinker-syntax` Rule 10，所以不列入。
+
+- **Cause/Effect**: *therefore*, *thus*, *so*, *consequently*, *as a result*
 - **Contrast**: *however*, *but*, *yet*, *nevertheless*, *in contrast*, *on the other hand*
 - **Addition**: *moreover*, *furthermore*, *additionally*, *also*, *in addition*
 - **Example**: *for instance*, *for example*, *specifically*, *such as*
 - **Elaboration**: *that is*, *in other words*, *namely*
-- **Exception**: *except*, *although*, *despite*, *even though*
+- **Concession/Exception**: *still*, *even so*, *nonetheless*, *the exception is*
 - **Sequence**: *first*, *second*, *finally*, *then*, *next*
 
 **Cognitive gain**: Reduced inference burden; argument structure is transparent
@@ -338,7 +340,7 @@ After completing all revisions, run this checklist **before finalizing output**.
 - [ ] No sentence has a subject that is unconnected to the subject of the previous sentence without a warranted transition
 - [ ] Topic and point are stated in the first 1–2 sentences of each paragraph
 - [ ] The same entity is referred to with the same term throughout any comparison or contrast
-- [ ] Every connective precisely matches the logical relation it signals (contrast → "however/in contrast"; elaboration → "moreover/furthermore"; cause → "therefore/consequently")
+- [ ] Every connective precisely matches the logical relation it signals (contrast → "however/in contrast"; addition → "moreover/furthermore"; elaboration → "that is/in other words"; cause → "therefore/consequently")
 - [ ] No "while" used for contrast; no "also" used for contrast
 - [ ] Space devoted to each claim is proportionate to its importance in the argument
 - [ ] Every open question is named in the sentence that raises it
@@ -376,7 +378,7 @@ This step catches the most common failure mode: fixing one coherence problem whi
 ## Coherence Diagnostics (Chapter 5 Framework)
 
 ### Issue 1: [Specific Problem]
-- **Principle violated**: [Which of 7 principles]
+- **Principle violated**: [Which of 8 principles]
 - **Original passage**: "[Quote]"
 - **Cognitive burden**: [How this affected readers - e.g., "Topic shift mid-paragraph broke coherence arc"]
 - **Fix applied**: "[Revised passage]"

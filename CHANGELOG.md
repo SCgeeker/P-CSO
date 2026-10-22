@@ -5,6 +5,34 @@ All notable changes to P-CSO Writing Skills will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-10-22
+
+### Changed - 規則衝突整併；`manuscript-writing-review` 縮為三道稽核
+
+#### Breaking
+- `manuscript-writing-review` 刪除原 Pass 1–3（冗詞、被動語態、句構）。這三道與
+  `pinker-syntax`、`english-editing` 重疊，且原本建議用 dash 合併句子，與 Rule 7 衝突。
+  原 Pass 4–6 改編號為 Pass 1–3（術語、數值與引註、主張紀律）。依舊編號呼叫
+  「Pass 4–6」的用法需改為「Pass 1–3」
+
+#### Fixed
+- `pinker-syntax` Rule 10 與 Rule 11 互相矛盾：Rule 11 原本建議以 although／because
+  取代 and，那正是 Rule 10 要拆掉的從屬子句。現在 Rule 11 改用句內 but／yet／so，
+  或拆句後用句首 however／therefore；Rule 10 規定拆句時要用句首連接副詞保留關係
+- `english-editing` 抵消 Rules 9–10：刪除以 with／where／as 合併句子的建議，
+  改為明訂不合併句子、不新增子句
+- `pinker-coherence` 連接詞清單移除 because、although、even though、despite
+- `pinker-coherence` 原則數由 7 更正為 8；addition 與 elaboration 的連接詞分開
+- `english-editing` 移除指向已退役 `/notes-to-manuscript`、`/pinker-quick` 的引用
+- `manuscript-writing-review`、`english-editing`、`p-cso-workflow` 的 description
+  加引號，修正嚴格 YAML 解析失敗
+
+#### Changed
+- `pinker-syntax` references 補上 Rule 11（負面約束、自我檢查、速查表）；
+  Rule 11 併入「Rules 7–11」一節；兩個 ✅ 範例改為不含關係子句
+- `p-cso-workflow` Stage 4 改為執行 `manuscript-writing-review` 全部三道稽核
+- README 版本與引用資訊更新
+
 ## [1.0.0] - 2026-08-28
 
 ### Changed - Thin Orchestrator Architecture

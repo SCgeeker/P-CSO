@@ -1,6 +1,6 @@
 ---
 name: p-cso-workflow
-description: Transform research notes to cognitively optimized manuscript via Pinker's Cognitive Style Optimization (syntax + coherence from "The Sense of Style"), then audit terminology, numbers, and claims. Triggers: improve readability, convert notes to prose, optimize research writing for clarity, notes-to-manuscript, draft reads like a study note, prose is not in academic tone.
+description: 'Transform research notes to cognitively optimized manuscript via Pinker''s Cognitive Style Optimization (syntax + coherence from "The Sense of Style"), then audit terminology, numbers, and claims. Triggers: improve readability, convert notes to prose, optimize research writing for clarity, notes-to-manuscript, draft reads like a study note, prose is not in academic tone.'
 ---
 
 # P-CSO Workflow: Complete Notes-to-Manuscript with Cognitive Optimization
@@ -111,18 +111,17 @@ After Stage 2 completes, invoke the `/pinker-coherence` skill on the syntax-opti
 
 ### STAGE 4: Terminology, Numerical, and Claim Audit
 
-Invoke `/manuscript-writing-review` on the coherence-optimized text. Its six passes overlap
-Stages 2 and 3 in passes 1–3, so on a text that has already been through them, **run passes 4,
-5, and 6 in targeted mode** unless the user asks for a full review.
+Invoke `/manuscript-writing-review` on the coherence-optimized text and run all three passes.
+It does not touch sentence style, so it does not overlap Stages 2 and 3.
 
-- **Pass 4** settles terminology: one name per construct, the field-register test for content
+- **Pass 1** settles terminology: one name per construct, the field-register test for content
   words, and the rule that a term must not presuppose what the manuscript denies
-- **Pass 5** catches numbers and attributions that a revision elsewhere has made stale. Run it
+- **Pass 2** catches numbers and attributions that a revision elsewhere has made stale. Run it
   after any change that touches a count, a total, or a cited figure
-- **Pass 6** checks claim-evidence discipline: unsupported concessions, hedged accusations, and
+- **Pass 3** checks claim-evidence discipline: unsupported concessions, hedged accusations, and
   paragraphs that withdraw their own claims
 
-Pass 6 reports rather than edits. Bring its findings to the user.
+Pass 3 reports rather than edits. Bring its findings to the user.
 
 ---
 
@@ -205,7 +204,7 @@ converted all notation to LaTeX format. Want me to apply this to earlier section
 ---
 
 ## Stage 4: Terminology, Numerical, and Claim Audit
-[Output from /manuscript-writing-review passes 4-6: findings and proposed revisions]
+[Output from /manuscript-writing-review passes 1-3: findings and proposed revisions]
 
 ---
 
@@ -239,7 +238,7 @@ converted all notation to LaTeX format. Want me to apply this to earlier section
 | Complete draft, flow only | Stage 3, then Stage 4 |
 | Just need organization help | Stage 1 only |
 | Draft reads like a study note | Stage 3 (Principle 7D) first, then Stage 4 |
-| A revision changed a number, a term, or a count | Stage 4 alone, passes 4 and 5 |
+| A revision changed a number, a term, or a count | Stage 4 alone, passes 1 and 2 |
 
 **Stage 3 runs on every draft that reaches prose.** Register is where drafts have actually been
 rejected, and no other stage checks it.
@@ -252,7 +251,7 @@ rejected, and no other stage checks it.
 |----------|-------|------|
 | Sub-skill (Stage 2) | `/pinker-syntax` | Sentence-level optimization; owns Rules 1–11 |
 | Sub-skill (Stage 3) | `/pinker-coherence` | Discourse-level flow and register; owns the 8 Chapter 5 principles, including 7D study-note register |
-| Sub-skill (Stage 4) | `/manuscript-writing-review` | Terminology, numerical consistency, claim-evidence discipline; owns passes 1–6 |
+| Sub-skill (Stage 4) | `/manuscript-writing-review` | Terminology, numerical consistency, claim-evidence discipline; owns passes 1–3 |
 | After this skill | `/english-editing` | Final grammar and article polish |
 
 **This skill's unique contribution**: Stage 1 notes organization, the revision protocol, the
