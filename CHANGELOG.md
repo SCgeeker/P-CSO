@@ -5,6 +5,22 @@ All notable changes to P-CSO Writing Skills will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2026-12-03
+
+### Changed - Rule 7 擴及冒號、分號與同位語；Rule 9 收窄為非限定關係子句
+
+#### Changed
+- `pinker-syntax` Rule 7 由「不用 em-dash 連接子句」擴為「不用標點符號連接子句，少用同位語」：
+  冒號、分號、em-dash 都不用來連接兩個子句；"X, a Y, does Z"、"namely …"、冒號後接說明性名詞片語
+  改成獨立句。保留情況：引出短名詞列舉的冒號、研究問題前的 "asks:"、圖說面板標籤、表格儲存格
+- `pinker-syntax` Rule 9 由「不用關係子句」收窄為「不用非限定關係子句」：補充性的
+  which/who/when/where 子句改成獨立句並補錨定語；界定指涉的限定子句可保留，但須緊鄰先行詞、
+  不中心內嵌、保留關係代名詞。依據是逐例比較 Strunk 與 Pinker 書中範例的拆句與保留結果
+- `pinker-syntax` 負面約束、Self-Review Checklist、速查表與範例同步更新；Pinker 平行結構範例加註
+  依 Rule 7 的再改寫
+- `pinker-coherence` 新增負面約束 4b（標點不算連接詞）；Elaboration 連接詞移除 *namely*、*that is*
+- `p-cso-workflow` Stage 2 說明同步，並提醒 Stage 3 不可用冒號或同位語改回去
+
 ## [2.0.0] - 2026-10-22
 
 ### Changed - 規則衝突整併；`manuscript-writing-review` 縮為三道稽核

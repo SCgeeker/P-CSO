@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Academic writing system based on Pinker's Cognitive Style Optimization framework for enhancing clarity and coherence in scholarly writing",
-    "version": "2.0.0"
+    "version": "2.1.0"
   },
   "plugins": [
     {

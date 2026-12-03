@@ -25,17 +25,45 @@
 ❌ "The analysis of multiple experiments **suggest** a robust effect."
 ✅ "The analysis of multiple experiments **suggests** a robust effect."
 
-## Rule 7: 不用 em-dash 連接子句
+## Rule 7: 不用標點連接子句，少用同位語
 ❌ "The effect is bounded within 1–4 objects — the range of subitization."
 ✅ "The effect is bounded within 1–4 objects. This range corresponds to subitization."
+
+**7a 冒號連接子句**
+❌ "… rests on a consolidation hypothesis: sleep replays the day's encoding …"
+✅ "… rests on a consolidation hypothesis. According to this hypothesis, sleep replays the day's encoding …"
+
+**7b 同位語**
+❌ "Our pilot study, a preregistered overnight recall experiment, found …"
+✅ "Our pilot study found … in a preregistered overnight recall experiment."
+
+**7b namely + 冒號說明**
+❌ "… the largest gains, namely the word pairs studied only once before sleep: *anchor–river* …"
+✅ "… the largest gains. They belong to word pairs that were studied only once before sleep, such as *anchor–river* …"
+（拆掉的是非限定的 namely 同位語；保留的 *word pairs that were studied only once* 是限定子句，Rule 9 允許）
+
+**可保留**：引出短名詞列舉的冒號，如 "Three features varied: shape, size, and color."
 
 ## Rule 8: 不用括號放行內列表
 ❌ "Three features (shape, orientation, color) were tested."
 ✅ "Three features were tested, including shape, orientation, and color."
 
-## Rule 9: 不用關係子句
+## Rule 9: 不用非限定關係子句；限定子句可保留
+**非限定 → 拆句**
 ❌ "The effect, which was replicated in Experiment 2, supports the hypothesis."
 ✅ "The effect supports the hypothesis. It was replicated in Experiment 2."
+
+**限定 → 保留**（Strunk）
+✅ "The candidate who best meets these requirements will obtain the place."
+❌ 硬拆："Some candidate will best meet these requirements. That candidate will obtain the place."（重新指認，又碎又贅）
+
+**限定但掛錯先行詞 → 仍要拆或重排**（Strunk）
+❌ "He wrote three articles about his adventures in Spain, which were published in Harper's Magazine."（which 掛到 Spain）
+✅ "He published in Harper's Magazine three articles about his adventures in Spain."
+
+**保留關係代名詞**（Pinker）
+❌ "…most previous publications claiming genetic associations with behavioral traits are false positives…"
+✅ "…most of the previous publications that claimed genetic associations with behavioral traits are false positives…"
 
 ## Rule 10: 能用直接句就不用從屬子句
 ❌ "Although the distance effect was absent, the congruency effect remained robust."
@@ -51,6 +79,9 @@ BEFORE: "The authors propose that distinct selection pressures have influenced c
 AFTER: "The authors propose that distinct selection pressures have influenced cognitive abilities and personality traits: mutation-selection balance accounts for differences in cognitive ability, whereas balancing selection accounts for differences in personality traits."
 
 RULE：把兩個子句鎖進相同的因果順序，並統一用詞，讓平行結構真正對稱（這是 Pinker 原書中最複雜的一組修訂，涉及重新排列 + 統一術語 + 對稱句法三重操作）。
+
+⚠️ 此 AFTER 是 Pinker 原書版本，以冒號連接子句，依本技能 Rule 7 仍需再拆：
+"… influenced cognitive abilities and personality traits. Mutation-selection balance accounts for differences in cognitive ability. Balancing selection, by contrast, accounts for differences in personality traits."
 
 ---
 

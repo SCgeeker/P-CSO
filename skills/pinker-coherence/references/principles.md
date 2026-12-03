@@ -12,6 +12,7 @@ Before applying the principles, scan for these patterns. Any match is a violatio
 2. **No buried lede** — do not discover the topic and point only in the last sentence. State the governing topic at the outset.
 3. **No synonymomania in comparisons** — do not use different words for the same entity when comparing or contrasting two things. Hold all language constant except the one word that marks the actual difference (Rule of One Variable).
 4. **No ambiguous connective** — do not use "while" when you mean contrast (it also means temporal overlap); do not use "also" when you mean contrast (it signals similarity). Choose the precise connective The same fault occurs with "and" used for contrast, cause or concession; sentence-level conjunction load is `/pinker-syntax` Rule 11.
+4b. **No punctuation as connective** — no colon, semicolon, or em-dash joining two clauses, and no appositive doing the work of a sentence ("X, a Y, does Z"; "namely …"). Split the sentence or use a word connective. Owned by `/pinker-syntax` Rule 7.
 5. **No redundant connectives** — do not write "the reason is because"; "reason" already encodes explanation. Use "the reason is that."
 6. **No disproportionate space** — do not devote 90% of a passage to opposing the main claim while only 10% argues for it. Proportion of verbiage signals proportion of importance.
 7. **No unnamed thematic jumps** — do not move between thematic concepts without naming the connecting thread. Label each theme explicitly; use a cluster of related terms within each.
@@ -125,7 +126,9 @@ Naming a concept is given-before-new at document scale (Principle 2). Check wher
 - **Contrast**: *however*, *but*, *yet*, *nevertheless*, *in contrast*, *on the other hand*
 - **Addition**: *moreover*, *furthermore*, *additionally*, *also*, *in addition*
 - **Example**: *for instance*, *for example*, *specifically*, *such as*
-- **Elaboration**: *that is*, *in other words*, *namely*
+- **Elaboration**: *in other words*, *specifically*, or a new sentence that opens on the elaborated noun ("According to this hypothesis, …"). Avoid *namely* and *that is* when they introduce an appositive.
+
+**Punctuation is not a connective.** Never use a colon, semicolon, or em-dash to carry the relation between two clauses, and do not introduce elaboration as an appositive. Name the relation with a word or split the sentence. The rule and its exceptions (short list after a colon, "asks:" before a research question, figure panel labels, table cells) are owned by `/pinker-syntax` Rule 7.
 - **Concession/Exception**: *still*, *even so*, *nonetheless*, *the exception is*
 - **Sequence**: *first*, *second*, *finally*, *then*, *next*
 
@@ -340,7 +343,8 @@ After completing all revisions, run this checklist **before finalizing output**.
 - [ ] No sentence has a subject that is unconnected to the subject of the previous sentence without a warranted transition
 - [ ] Topic and point are stated in the first 1–2 sentences of each paragraph
 - [ ] The same entity is referred to with the same term throughout any comparison or contrast
-- [ ] Every connective precisely matches the logical relation it signals (contrast → "however/in contrast"; addition → "moreover/furthermore"; elaboration → "that is/in other words"; cause → "therefore/consequently")
+- [ ] Every connective precisely matches the logical relation it signals (contrast → "however/in contrast"; addition → "moreover/furthermore"; elaboration → "in other words/specifically"; cause → "therefore/consequently")
+- [ ] No colon, semicolon, or em-dash carries a relation between clauses, and no new appositive was introduced (`/pinker-syntax` Rule 7)
 - [ ] No "while" used for contrast; no "also" used for contrast
 - [ ] Space devoted to each claim is proportionate to its importance in the argument
 - [ ] Every open question is named in the sentence that raises it

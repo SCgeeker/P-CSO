@@ -2,7 +2,7 @@
 
 **P-CSO**: Pinker's Cognitive Style Optimization
 **Framework**: Steven Pinker's "The Sense of Style" (Chapters 4 & 5)
-**Version**: 2.0.0
+**Version**: 2.1.0
 **Author**: Sau-Chin Chen
 
 ---
@@ -222,9 +222,9 @@ P-CSO（Pinker's Cognitive Style Optimization）是基於認知科學原理的�
 | 2. 解析崩潰 | 嵌套從句 | 拆分為簡單句 | 避免 "The X who did Y that Z designed..." |
 | 3. 資訊密度 | 冗長表述 | 刪除冗餘詞彙 | "decide" 而非 "make a decision" |
 | 4. 預期順序 | 新資訊在前 | 已知資訊在前 | "Results are explained by..." |
-| 5. 歧義 | 花園路徑 | 添加標記、重新排序 | 補上補語標記 "that"；不新增 which 子句（Rule 9） |
+| 5. 歧義 | 花園路徑 | 添加標記、重新排序 | 補上補語標記 "that"；不新增非限定 which 子句（Rule 9） |
 | 6. 一致性 | 一致性錯誤 | 修復平行結構 | "both X and Y" 使用匹配結構 |
-| 7-10. 子句規範 | em-dash、括號列表、關係子句、從屬子句 | 拆為獨立句或改用 SVO | "X. Y." 而非 "X, which Y" |
+| 7-10. 子句規範 | 冒號／分號／em-dash 連接子句、同位語、括號列表、非限定關係子句、從屬子句 | 拆為獨立句或改用 SVO；限定關係子句可保留 | "X. Y." 而非 "X, which Y" 或 "X: Y" |
 | 11. 連接詞負荷 | 一句多個 and；以 and 表對比 | 拆句並換用精確連接詞 | 句內用 "but"、"so"；拆句用 "However,"、"Therefore,"；不用 although／because（Rule 10） |
 
 **使用 `/pinker-syntax` 處理這些問題**
@@ -402,15 +402,15 @@ description: Skill 用途和使用時機的簡要描述（最多 1024 字符）
 **建議引用**：
 ```
 Chen, S.-C. (2026). P-CSO Writing Skills: Pinker's Cognitive Style Optimization
-  for Academic Writing (Version 2.0.0). https://github.com/SCgeeker/P-CSO
+  for Academic Writing (Version 2.1.0). https://github.com/SCgeeker/P-CSO
 ```
 
 ---
 
 ## 版本資訊
 
-**當前版本**: 2.0.0
-**發布日期**: 2026-10-22
+**當前版本**: 2.1.0
+**發布日期**: 2026-12-03
 **狀態**: ✅ 可用於生產環境，歡迎反饋
 **變更紀錄**: 見 `CHANGELOG.md`
 

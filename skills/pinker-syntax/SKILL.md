@@ -13,7 +13,7 @@ description: This skill should be used to optimize sentence-level syntax for cog
 使用者提到句子拗口、難以解析、繞口的措辞；審稿人說句子層級難讀；或出現中心內嵌、左分支結構、名詞堆疊、花園路徑句、工作記憶負荷過重等情境。
 
 ## 動手前：Negative Constraints 掃描
-掃描前置修飾語堆疊、名詞堆疊、中心內嵌子句、花園路徑句、重輕排序錯誤、新舊資訊排序錯誤、平行結構不一致、錯置修飾語、em-dash 連接子句、括號行內列表、關係子句、可省略的從屬子句、連接詞串接、以 and 表對比——命中即違規。完整清單見 `references/rules-detail.md`。
+掃描前置修飾語堆疊、名詞堆疊、中心內嵌子句、花園路徑句、重輕排序錯誤、新舊資訊排序錯誤、平行結構不一致、錯置修飾語、標點（冒號／分號／em-dash）連接子句、同位語、括號行內列表、非限定關係子句、可省略的從屬子句、連接詞串接、以 and 表對比——命中即違規。完整清單見 `references/rules-detail.md`。
 
 ## 6 大認知優化規則
 1. **Reduce Memory Load** — light-before-heavy；把複雜片語移到句尾，別堆在主詞前。
@@ -28,9 +28,9 @@ description: This skill should be used to optimize sentence-level syntax for cog
 ## Rules 7–11（全域 P-CSO Canonical 規範——一條都不能少）
 > 這五條是全域 CLAUDE.md 與 `/p-cso-workflow` 引用的 canonical 出處，每次修訂都必須套用。
 
-7. **不用 em-dash 連接子句** — 拆成獨立句子或用明確連接詞。
+7. **不用標點符號連接子句，少用同位語** — 冒號、分號、em-dash 都不用來連接兩個子句，拆成兩句或改用 and／so／but／because 等連接詞。同位語（"X, a Y, does Z"、"namely …"、冒號後接說明性名詞片語）改成獨立句；若改寫後的資訊是在界定指涉，可用限定關係子句（Rule 9）。保留情況：引出短名詞列舉的冒號、研究問題前的 "asks:"、圖說面板標籤、表格儲存格，仍以少用為原則。
 8. **不用括號放行內列表** — 改用 "including X, Y, and Z"。
-9. **不用關係子句（which/that/who）** — 改寫成獨立句子。
+9. **不用非限定關係子句；限定關係子句可保留** — 逗號＋which/who/when/where 的補充子句改成獨立句，並補上錨定語（如 *According to this hypothesis*、*At that time*）。界定「是哪一個」的限定子句可保留，但須緊鄰先行詞、不中心內嵌、保留關係代名詞（不縮成分詞）。
 10. **能用直接 SVO 句就不用從屬子句** — 優先主詞-動詞-受詞，避免 although/because/while 造成的隱性依賴。拆成兩句時，用句首連接副詞（however / therefore）標出原本的關係，不可讓關係消失。
 11. **連接詞負荷** — 逐句清點對等連接詞。一句三個以上的 and 即為串接，必須拆句。每個 and 都要問：這裡的關係真的是「加合」嗎？若實為對比、因果或讓步，換成精確的連接詞：句內用 but / yet / so，拆句用 however / therefore。不換成 although / because（見 Rule 10）。以 and 作為預設接合詞會把論證結構壓平成清單，並遮蔽最該被看見的那一個關係。
 
@@ -55,9 +55,10 @@ description: This skill should be used to optimize sentence-level syntax for cog
 | 句意有歧義 | Rule 5 |
 | 列表/比較混亂 | Rule 6 |
 | 整體用詞冗贅 | Rule 3 |
-| 含 em-dash / 括號 / which 子句 | Rules 7–10 |
+| 含冒號／分號／em-dash 連接子句、同位語 | Rule 7 |
+| 含括號列表 / which 子句 / 從屬子句 | Rules 8–10 |
 | 一句多個 and／用 and 表對比 | Rule 11 |
 
 ---
-**Skill Version**：3.0
+**Skill Version**：3.2（Rule 7 擴及冒號、分號與同位語；Rule 9 收窄為非限定關係子句）
 **References**：`references/rules-detail.md`（規則詳解、Checklist、Output Format）、`references/examples.md`（精選範例）

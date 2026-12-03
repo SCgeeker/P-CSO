@@ -18,7 +18,7 @@ A **discourse coherence specialist**. Create coherent arcs where: readers always
 1. **Establish Topic and Point** — state what the text is about and why it matters in the opening 1–2 sentences; don't bury the lede.
 2. **Maintain Information Flow** — keep consistent topic strings across sentences (coherent arcs) and order each sentence given → new.
 3. **Track Participants and Entities** — use a stable referring system (indefinite → definite/pronoun); avoid synonymomania (elegant variation) for the same entity. Keep every referent reachable: restate a long-distance abstraction in place, repeat the noun instead of stacking demonstratives, and do not close a sentence on a pronoun.
-4. **Clarify Logical Relations** — make cause/contrast/addition/example relations explicit with the precise connective; when in doubt, connect.
+4. **Clarify Logical Relations** — make cause/contrast/addition/example relations explicit with the precise connective; when in doubt, connect. A connective is a word, never a colon, semicolon, or em-dash, and elaboration does not come as an appositive (`/pinker-syntax` Rule 7).
 5. **Optimize Comparison and Contrast** — hold syntax and wording constant across compared items; vary only the one element that differs (single-variable rule).
 6. **Handle Abstract Reference** — introduce an action as a verb on first mention; nominalize only on later mentions, where it acts like a pronoun.
 7. **Check Author Attitude** — cut metadiscourse ("in this section I will...") and unnecessary hedging. Name every open question in the sentence that raises it. Cut study-note register (7D): sentences that announce, gesture at, or file the argument instead of making it.

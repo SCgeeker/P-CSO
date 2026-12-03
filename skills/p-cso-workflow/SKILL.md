@@ -91,8 +91,13 @@ Invoke the `/pinker-syntax` skill on the current draft (scaffold or user-provide
 
 - Pass the full draft text
 - The skill applies Rules 1–11: the six Chapter 4 cognitive rules, the four canonical clause
-  conventions (Rules 7–10: no em-dashes, no inline parenthetical lists, no relative clauses, no
-  subordinate clauses where SVO works), and Rule 11 on connective load
+  conventions (Rules 7–10: no colon, semicolon, or em-dash joining clauses and few appositives,
+  no inline parenthetical lists, no non-restrictive relative clauses (restrictive ones may stay
+  when they sit next to their antecedent and are not center-embedded), no subordinate clauses
+  where SVO works),
+  and Rule 11 on connective load
+- Stage 3 must not undo Rule 7: a coherence fix that "names the thread" with a colon or an
+  appositive reintroduces the fault. `/pinker-coherence` carries the same constraint as 4b
 - Collect the syntax-optimized text as input for Stage 3
 
 ---

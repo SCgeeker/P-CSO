@@ -16,9 +16,10 @@
 6. **無「新在前、舊在後」排序** — 已知（熟悉）資訊在前，新資訊在主要子句出現。
 7. **平行子句不可任意變換句法** — 平行內容用平行結構。
 8. **無錯置修飾語** — 修飾語依附於緊鄰的前一個詞，place next to what it modifies。
-9. **不用 em-dash 連接子句** — 拆成獨立句子或用明確連接詞。
+9. **不用標點連接子句** — 冒號、分號、em-dash 連接兩個子句，拆成獨立句子或用明確連接詞（Rule 7）。
+9b. **少用同位語** — "X, a Y, does Z"、"namely …"、冒號後接說明性名詞片語（Rule 7）。
 10. **不用括號放行內列表** — 改用 "including X, Y, and Z"。
-11. **不用關係子句（which/that/who）** — 改寫成獨立句子。
+11. **不用非限定關係子句** — 逗號＋which/who/when/where 的補充子句改寫成獨立句子；限定子句可保留（Rule 9）。
 12. **能用直接 SVO 句就不用從屬子句** — 優先主詞-動詞-受詞。
 13. **無連接詞串接** — 一句三個以上的 and 即為串接，拆句（Rule 11）。
 14. **不以 and 表對比、因果或讓步** — 依實際關係換成精確的連接詞（Rule 11）。
@@ -74,14 +75,41 @@
 
 Rules 7–11 延伸自 6 大 Pinker 規則，構成全域 CLAUDE.md 與 `/p-cso-workflow` 引用的 canonical 規範，每次修訂都必須套用：
 
-**Rule 7：不用 em-dash 連接子句**
-理由：em-dash 常被用來偷懶地黏合兩個本該獨立的想法。改寫為兩個句子，語意關係更明確。
+**Rule 7：不用標點符號連接子句，少用同位語**
+理由：em-dash、冒號、分號常被用來偷懶地黏合兩個本該獨立的想法，句間關係留給讀者去猜。同位語把第二個命題塞進名詞片語，讀者得一邊暫存主詞一邊消化插入的說明。
+
+**7a. 標點連接子句**
+- 冒號、分號、破折號都不用來連接兩個獨立子句。
+- 改成兩個句子，或用 and／so／but／because 等連接詞。用 and 時仍受 Rule 11 檢查；用 because 時注意 Rule 10。
+
+**7b. 同位語**
+- 少用 "X, a Y, does Z"、"namely …"，以及冒號後接說明性名詞片語。
+- 改成獨立句。若改寫後的資訊是在界定「是哪一個」，可用限定關係子句（Rule 9 允許）。
+
+**可保留（仍以少用為原則）**
+- 引出短名詞列舉的冒號（例："three features: shape, size, and color"）
+- 研究問題前的 "asks:"
+- 圖說的面板標籤（"(A) …"、"Panel B: …"）
+- 表格儲存格內的文字
+
+**判準**：標點兩側各自能獨立成句，或標點後是一個說明前項的名詞片語 → 違規。標點後只是短列舉 → 可保留。
 
 **Rule 8：不用括號放行內列表**
 理由：括號打斷主要語句的閱讀節奏。改用 "including X, Y, and Z" 這類完整的列舉句法。
 
-**Rule 9：不用關係子句（which/that/who）**
-理由：關係子句常導致中心內嵌與資訊密度過高。拆成獨立句子，讓每個子句只承載一個命題。
+**Rule 9：不用非限定關係子句；限定關係子句可保留**
+（依據：以 Strunk (1999) 與 Pinker (2015) 的修改前後範例，逐例比較「拆成完整句」與「保留關係子句」的結果）
+
+先判斷子句類型：
+- **非限定（supplementary）**：旁白補充，拿掉不改變主句真值，前面可加逗號。Strunk 指出這類句子是「兩個本可分開說的陳述」。→ **改寫成獨立句子**，並補錨定語（*According to this hypothesis*、*At that time*、*Later*），讓句間關係說出來。
+- **限定（integrated）**：界定「是哪一個」，拿掉會改變指涉。硬拆就得用 "Some X… That X…" 重新指認，又碎又贅。→ **可保留**，但須同時滿足：
+  1. 緊鄰先行詞（不可讓 which 掛到較近的錯誤名詞）
+  2. 不中心內嵌（子句不夾在主詞與主要動詞之間形成多層嵌套）
+  3. filler–gap 距離短（必要時被動化：*who has been tapped by …*）
+  4. 保留關係代名詞，不縮成分詞（Pinker：*that/which* 是防花園路徑的路標）
+
+**限定子句仍要拆的情況**：違反上述任一條件，或句子已超過一個命題的負荷。
+**拆句後的檢查**：拆完若成了一串沒有連接詞的短句（Strunk 的 Macbeth 例），就違反 Rule 11 與 `/pinker-coherence` Principle 4，要補連接詞。
 
 **Rule 10：能用直接句就不用從屬子句**
 理由：從屬連接詞（although、because、while 等）製造隱性的邏輯依賴，讀者需要暫存前句才能理解後句。改寫為兩個直述句，並用句首連接副詞（however、therefore）標出原本的關係。拆句不可讓關係消失：「A. B.」若讀起來像兩件並列的事實，就違反了 Rule 11。
@@ -115,8 +143,8 @@ Rules 7–11 延伸自 6 大 Pinker 規則，構成全域 CLAUDE.md 與 `/p-cso-
 
 修訂完成後，在最終輸出前，將每個被修改的句子對照以下清單檢查。任一項失敗就要修正：
 
-- [ ] 修訂過程中沒有句子新增關係子句（which/that/who）
-- [ ] 修訂沒有引入 em-dash 連接子句
+- [ ] 修訂過程中沒有新增非限定關係子句；保留或新增的限定子句都緊鄰先行詞、未中心內嵌、保留關係代名詞
+- [ ] 修訂沒有引入冒號、分號或 em-dash 連接子句，也沒有新增同位語（Rule 7）
 - [ ] 修訂後的句子沒有變成左分支（重修飾語堆在主詞前）
 - [ ] 沒有引入新的花園路徑歧義
 - [ ] 沒有在缺乏 given-new 正當性的情況下使用被動語態
@@ -208,7 +236,8 @@ Rules 7–11 延伸自 6 大 Pinker 規則，構成全域 CLAUDE.md 與 `/p-cso-
 | Sentence ambiguous | Rule 5 |
 | Lists / comparisons messy | Rule 6 |
 | General wordiness | Rule 3 |
-| Contains em-dash / parentheses / which-clause | Rules 7–10 |
+| Colon / semicolon / em-dash joining clauses, or an appositive | Rule 7 |
+| Parenthetical list / which-clause / subordinate clause | Rules 8–10 |
 | Three or more "and" in a sentence / "and" used for contrast | Rule 11 |
 
 ---
